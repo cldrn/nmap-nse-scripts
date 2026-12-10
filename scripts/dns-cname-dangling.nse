@@ -241,7 +241,6 @@ local function resolve_cname(domain, dns_server)
   end
   opts.dtype = "CNAME"
   opts.retAll = true
-  opts.retPkt = true
 
   local status, result = dns.query(domain, opts)
   if not status then
